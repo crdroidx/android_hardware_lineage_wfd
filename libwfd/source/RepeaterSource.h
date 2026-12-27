@@ -1,3 +1,8 @@
+/*
+ * SPDX-FileCopyrightText: 2012 The Android Open Source Project
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
 #ifndef REPEATER_SOURCE_H_
 
 #define REPEATER_SOURCE_H_
